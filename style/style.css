@@ -1,0 +1,296 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #2e1f54;
+  color: white;
+}
+
+
+.navegador {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #14082e;
+  padding: 30px 50px;
+}
+
+.logo img {
+  width: 100px;
+  height: 40px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.menu .boton {
+  background: #a259ff;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: white;
+}
+
+
+.cuerpo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 90vh; 
+}
+
+
+.texto-parte1 {
+  width: 50%;
+  padding: 50px;
+}
+
+.texto-parte1 h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.texto-parte1 p {
+  margin-bottom: 25px;
+  color: #ddd;
+}
+
+.botones {
+  display: flex;
+  gap: 15px;
+}
+
+.boton-primero {
+  background: white;
+  color:  #ff4fa2;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.boton-secundario {
+  border: 2px solid white;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+
+.imagen-derecha {
+  width: 50%;
+  height: 100%;
+  background-image: url("../imagenes/hojasFondo.jpg"); 
+  background-size: cover;
+  background-position: right;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagen-derecha img {
+  width: 250px;
+}
+
+
+
+.segunda-parte {
+  background: rgb(240, 238, 238);
+  width: 100%;
+  padding: 50px 10%;
+  
+}
+
+.titulo2 {
+  color: #ff4fa2;
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.contenido {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 50px;
+}
+
+.computador img {
+  width: 500px;
+  margin-left: 100px;
+  max-width: 100%;
+  margin-top: 50px;
+}
+
+.texto2 {
+  flex: 1;
+  margin-left: 100px;
+}
+
+.tituloD {
+  color: #ff4fa2;
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.texto2 p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.texto2 ul {
+  list-style: none;
+  padding: 0;
+}
+
+.texto2 ul li {
+  margin-bottom: 10px;
+  color: #444;
+  font-size: 16px;
+}
+
+
+
+
+
+.tercera-parte {
+  background: #14082e;
+  width: 100%;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.tituloT {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.padre{
+   width: 600px; 
+   margin-left: 27%; 
+   text-align: center; 
+   margin-bottom: 30px;
+  }
+
+
+.nietomayor {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+
+
+
+
+.nieto {
+  background: #fff;
+  width: 300px;
+  padding: 30px 20px;
+  text-align: center;
+
+  
+}
+
+
+.plan {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.lite {
+  color: #ff4fa2;
+}
+
+
+.precio {
+  font-size: 32px;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.precio span {
+  font-size: 14px;
+  color: #666;
+  display: block;
+}
+
+
+.nieto ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.nieto ul li {
+  margin-left: 70px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #000;
+  
+}
+
+
+.descripcion {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+
+.boton {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: #333;
+  color: #fff;
+  text-decoration: none;
+}
+
+.boton-lite {
+   display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  background: #ff4fa2;
+}
+
+footer{
+  background-color: white;
+  color: #000;
+  height: 50px;
+}
+
+.textoF{
+  margin-left: 55px;
+}
+footer p{
+  display: inline;
+  
+}
+.rosado{
+  color: #ff4fa2;
+}
